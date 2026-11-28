@@ -268,6 +268,9 @@ p{margin:0}
 .contact-grid.solo{grid-template-columns:1fr;max-width:760px;text-align:center}
 .contact-grid.solo .ways .lead{margin-left:auto;margin-right:auto}
 .contact-grid.solo .ways .btn-row{justify-content:center}
+.book-box{margin:1.75rem auto 0;max-width:520px;border:1px solid var(--line-dark);border-radius:var(--radius);padding:1.4rem 1.5rem;background:var(--field)}
+.book-box h3{color:var(--paper);font-size:1.2rem;margin-bottom:.4rem}
+.book-box p{color:var(--muted-dark);font-size:1rem;margin-bottom:1rem}
 .ways h2{margin-bottom:.75rem}
 .ways .lead{margin:0 0 1.5rem;max-width:30em}
 .big-num{display:inline-block;font-family:var(--font-display);font-weight:800;font-size:clamp(1.7rem,4vw,2.3rem);color:var(--yellow);text-decoration:none;letter-spacing:.01em;margin-bottom:1rem}
@@ -521,7 +524,7 @@ p{margin:0}
     <div class="faq">
       <details>
         <summary>How do I get a quote, and is it free?</summary>
-        <p>Quotes are free. Call, text or WhatsApp <a href="tel:+447469042726">07469 042726</a>. A photo of the job helps. For bigger jobs we'll come out and look. We aim to get back to you with a quote within 24 hours.</p>
+        <p>Quotes are free. Call, text or WhatsApp <a href="tel:+447469042726">07469 042726</a>. A photo of the job helps. For bigger jobs we'll come out and look: you can <a href="https://bookings.cloud.microsoft/owa/calendar/KerrElectricalServices1@kerrelectricalservices.com/bookings/" target="_blank" rel="noopener">book an evening quote visit online</a>, Monday to Friday between 6pm and 7pm. We aim to get back to you with a quote within 24 hours.</p>
       </details>
       <details>
         <summary>Do you cover my area?</summary>
@@ -571,7 +574,7 @@ p{margin:0}
   <div class="wrap contact-grid solo" data-contact-grid>
     <div class="ways">
       <span class="eyebrow">Get a quote</span>
-      <h2>Quotes are free. Call or message us.</h2>
+      <h2>Quotes are free. Call, message or book a visit.</h2>
       <p class="lead">Quickest is a call or a WhatsApp. Either way, tell us what needs doing and where you are.</p>
       <a class="big-num" href="tel:+447469042726">07469 042726</a>
       <div class="btn-row">
@@ -579,9 +582,13 @@ p{margin:0}
         <a class="btn btn-outline" href="https://wa.me/447469042726?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20some%20electrical%20work." target="_blank" rel="noopener">WhatsApp</a>
         <a class="btn btn-outline" href="sms:+447469042726">Text</a>
       </div>
+      <div class="book-box" data-book-wrap hidden>
+        <h3>Book an evening quote visit</h3>
+        <p>Monday to Friday, between 6pm and 7pm. Pick a date online and tell us about the job. Need a different time? WhatsApp us.</p>
+        <a class="btn btn-yellow" href="#contact" data-book>Book a quote visit</a>
+      </div>
       <p class="alt">
         Email: <a href="mailto:info@kerrelectricalservices.com">info@kerrelectricalservices.com</a><br>
-        <span data-book-wrap hidden>Prefer to book a visit? <a href="#contact" data-book>Choose a time online</a><br></span>
         Facebook: <a href="https://www.facebook.com/KerrElectricalServices/" target="_blank" rel="noopener">Kerr Electrical Services</a>
       </p>
     </div>
@@ -648,7 +655,7 @@ p{margin:0}
   // ---- One place to set the links ------------------------------------------
   // Booking link: Microsoft Bookings (e.g. "https://outlook.office365.com/book/...") or Calendly
   // (e.g. "https://calendly.com/kerr-electrical/quote-visit"). Shown in the contact section once set.
-  var BOOKING_URL = "";
+  var BOOKING_URL = "https://bookings.cloud.microsoft/owa/calendar/KerrElectricalServices1@kerrelectricalservices.com/bookings/";
   // Form delivery: a Formspree endpoint, e.g. "https://formspree.io/f/abcdwxyz" (free, emails info@...).
   // The form is hidden until this is set; paste the endpoint and it appears on the page.
   var FORM_ENDPOINT = "";
